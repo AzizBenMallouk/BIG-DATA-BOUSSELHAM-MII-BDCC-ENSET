@@ -22,11 +22,33 @@ Ce dépôt regroupe l'ensemble des travaux pratiques réalisés dans le cadre du
 
 ```
 BIG-DATA-BOUSELHAM-MII-BDCC/
+├── Tp1 - Manipulation de HDFS avec les commandes SHELL/
+├── TP 2 - Stockage Objet avec MinIO/
 ├── TP 3 - SPARK SQL/
 ├── TP 4 - Analyse en temps quasi réel des mesures de capteurs avec Spark Structured Streaming et HDFS/
 ├── TP 5 - Traitement de flux avec Kafka Streams/
 └── TP 6 - Atelier Big Data Apache Airflow pour l'orchestration des pipelines Big Data/
 ```
+
+---
+
+## TP 1 — Manipulation de HDFS avec les commandes SHELL
+
+**Technologies :** Hadoop HDFS, Docker, Shell
+
+### Objectif
+
+Maîtriser les commandes essentielles de HDFS à l'aide d'un conteneur NameNode (création d'arborescence, manipulation de fichiers, analyse des blocs et gestion de la réplication).
+
+---
+
+## TP 2 — Stockage Objet avec MinIO
+
+**Technologies :** MinIO, API S3, Postman, Docker, Docker Compose
+
+### Objectif
+
+Construire une organisation de données par préfixes (dossiers logiques) dans MinIO (ventes, clients, produits, logs, documents) via l'interface graphique, puis interagir avec ces données programmatiquement via l'API S3 en utilisant Postman.
 
 ---
 
@@ -192,13 +214,14 @@ Orchestrer des pipelines de données avec **Apache Airflow** déployé via Docke
 
 | Technologie | TP | Usage |
 |---|---|---|
+| Hadoop HDFS | TP1, TP4 | Stockage distribué des données |
+| MinIO (S3 API) | TP2 | Stockage d'objets (Object Storage) |
 | Apache Spark SQL | TP3 | Analyse batch sur CSV |
 | PySpark Structured Streaming | TP4 | Traitement de flux quasi temps réel |
-| Hadoop HDFS | TP4 | Stockage distribué des données |
 | YARN | TP4 | Gestion des ressources cluster |
 | Apache Kafka | TP5 | Broker de messages distribué |
 | Kafka Streams | TP5 | Traitement de flux par topologie |
 | Spring Boot | TP5 | Applications producer/consumer/streams |
 | Prometheus | TP5 | Métriques temps réel |
 | Apache Airflow | TP6 | Orchestration de pipelines |
-| Docker / Docker Compose | TP3–6 | Déploiement de l'infrastructure |
+| Docker / Docker Compose | TP1–6 | Déploiement de l'infrastructure |
